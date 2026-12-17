@@ -1,1 +1,1 @@
-A Restaurant Website, created as a project under Responsive Web Design course.
+A Restaurant Website, originally created as a project under Responsive Web Design course in 2019. 
